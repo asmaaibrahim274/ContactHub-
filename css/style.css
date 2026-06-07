@@ -1,0 +1,450 @@
+/* fonts */
+
+.inter-700 {
+    font-family: "Inter";
+    font-weight: 700;
+}
+
+.inter-600 {
+    font-family: "Inter";
+    font-weight: 600;
+}
+
+.inter-500 {
+    font-family: "Inter";
+    font-weight: 500;
+}
+
+.inter-400 {
+    font-family: "Inter";
+    font-weight: 400;
+}
+
+
+/* header */
+#header {
+    backdrop-filter: blur(20px);
+    background-color: oklab(0.999994 0.0000455677 0.0000200868 / 0.7);
+    height: 80px;
+    top: 0;
+    right: 0;
+    left: 0;
+    border-bottom: oklab(0.928 -0.000571842 -0.00597269 / 0.5) solid 0.666667px;
+}
+
+#header .hed-cont {
+    width: 95%;
+    margin: auto;
+    height: 80px;
+}
+
+#header .logo-img {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: linear-gradient(to right bottom, oklch(0.541 0.281 293.009) 0%, oklch(0.511 0.262 276.966) 100%);
+}
+
+#header .logo-img i {
+    font-size: 18px;
+}
+
+#header .logo-text h1 {
+    line-height: 32px;
+}
+
+#header .logo-text span {
+    color: oklch(0.541 0.281 293.009);
+}
+
+#header .logo-text p {
+    font-size: 12px;
+    line-height: 16px;
+    color: oklch(0.551 0.027 264.364);
+}
+
+#header button {
+    border-radius: 12px;
+    background: linear-gradient(to right, oklch(0.541 0.281 293.009) 0%, oklch(0.511 0.262 276.966) 100%);
+    padding: 0 20px;
+    font-size: 14px;
+    line-height: 20px;
+    height: 40px;
+}
+
+#header .icon-div {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    color: oklch(0.551 0.027 264.364);
+    transition: .15s;
+}
+
+#header .icon-div:hover {
+    color: rgb(54, 65, 83);
+    background-color: rgb(243, 244, 246);
+}
+
+#header .img-div {
+    width: 40px;
+    height: 40px;
+}
+
+#header .img-div img {
+    border-radius: 12px;
+    border: 2px solid rgb(243, 244, 246);
+}
+
+/* main */
+.main {
+    padding: 32px;
+    padding-top: 112px;
+}
+
+.main .sec1 {
+    /* background-color: brown; */
+    margin-bottom: 32px;
+}
+
+.main .sub {
+    padding: 20px;
+    border: oklch(0.967 0.003 264.542) solid 0.666667px;
+    border-radius: 16px;
+    box-shadow: rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.1) 0px 1px 3px 0px, rgba(0, 0, 0, 0.1) 0px 1px 2px -1px;
+}
+
+.main .sub .icon-div {
+    width: 48px;
+    height: 48px;
+    background: linear-gradient(to right bottom, oklch(0.623 0.214 259.815) 0%, oklch(0.546 0.245 262.881) 100%);
+    border-radius: 12px;
+}
+
+.main .sub2 .icon-div {
+    background: linear-gradient(to right bottom, oklch(0.828 0.189 84.429) 0%, oklch(0.705 0.213 47.604) 100%);
+}
+
+.main .sub3 .icon-div {
+    background: linear-gradient(to right bottom, oklch(0.645 0.246 16.439) 0%, oklch(0.577 0.245 27.325) 100%)
+}
+
+.main .sub .text-div h3 {
+    font-size: 12px;
+    line-height: 16px;
+    color: oklch(0.551 0.027 264.364);
+}
+
+.main .sub .text-div p {
+    font-size: 24px;
+    line-height: 32px;
+}
+
+.main .sec2 .left-div {
+    /* min-height: 500px; */
+    scrollbar-width: none;
+}
+
+.main .sec2 .left-div h2 {
+    font-size: 30px;
+    line-height: 36px;
+}
+
+.main .sec2 .left-div p {
+    font-size: 14px;
+    line-height: 20px;
+    color: oklch(0.551 0.027 264.364);
+    margin-bottom: 20px;
+}
+
+.main .sec2 .left-div input {
+    box-sizing: content-box;
+    padding: 14px 16px 14px 44px;
+    height: 20px;
+    border-radius: 12px;
+    border: oklch(0.928 0.006 264.531) solid 0.666667px;
+    width: 90%;
+}
+
+.main .sec2 .left-div .contacts .contact-card {
+    border-radius: 16px;
+    border: oklch(0.967 0.003 264.542) solid .666667px;
+    overflow: hidden;
+    transition: .3s;
+}
+.main .sec2 .left-div .contacts .contact-card:hover{
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+}
+.main .sec2 .left-div .contacts .contact-card header{
+    padding: 16px 16px 0;
+}
+.main .sec2 .left-div .contacts .contact-card header .name-div {
+    width: 56px;
+    height: 56px;
+    border-radius: 12px;
+    font-size: 18px;
+    line-height: 28px;
+}
+
+.main .sec2 .left-div .contacts .contact-card header h3 {
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.main .sec2 .left-div .contacts .contact-card .phone-div .phone-icon {
+    width: 24px;
+    height: 24px;
+    background-color: oklch(0.932 0.032 255.585);
+    font-size: 9px;
+    border-radius: 6px;
+    color: #155dfc;
+}
+
+.main .sec2 .left-div .contacts .contact-card .phone-div .phone-icon+p {
+    font-size: 14px;
+    line-height: 20px;
+    color: oklch(0.551 0.027 264.364);
+}
+
+.main .sec2 .left-div .contacts .contact-card .body {
+    margin-top: 12px;
+    padding: 16px 16px 0;
+}
+
+.main .sec2 .left-div .contacts .contact-card .body p {
+    color: oklch(0.446 0.03 256.802);
+}
+
+.main .sec2 .left-div .contacts .contact-card .body .email .icon-div,
+.main .sec2 .left-div .contacts .contact-card .body .address .icon-div {
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    background-color: oklch(0.943 0.029 294.588);
+    font-size: 10px;
+    color: oklch(0.541 0.281 293.009);
+}
+
+.main .sec2 .left-div .contacts .contact-card .body .address .icon-div {
+    color: oklch(0.596 0.145 163.225);
+    background-color: oklch(0.95 0.052 163.051);
+}
+.main .sec2 .left-div .contacts .contact-card .body .group{
+    margin: 12px 0;
+}
+.main .sec2 .left-div .contacts .contact-card .body .group span{
+    background-color: oklch(0.962 0.044 156.743);
+    color: oklch(0.527 0.154 150.069);
+    border-radius: 6px;
+    font-size: 11px;
+    line-height: 17px;
+}
+.main .sec2 .left-div .contacts .contact-card footer{
+    padding: 10px 16px;
+    background-color: oklab(0.985 -0.00075442 -0.00185226 / 0.8);
+    border-top: oklch(0.967 0.003 264.542) solid 0.666667px;
+}
+.main .sec2 .left-div .contacts .contact-card footer .icon-div{
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: .3s;
+    background-color: oklch(0.985 0.002 247.839);
+}
+.main .sec2 .left-div .contacts .contact-card footer .phone-div{
+    background-color: oklch(0.979 0.021 166.113);
+    color: oklch(0.596 0.145 163.225);
+}
+.main .sec2 .left-div .contacts .contact-card footer .phone-div:hover{
+    background-color: #d0fae5;
+}
+.main .sec2 .left-div .contacts .contact-card footer .email-div{
+    background-color: oklch(0.969 0.016 293.756);
+    color: oklch(0.541 0.281 293.009);
+}
+.main .sec2 .left-div .contacts .contact-card footer .email-div:hover{
+    background-color: #ede9fe;
+    color: #ffb900;
+}
+.main .sec2 .left-div .contacts .contact-card footer .Favorites-div ,
+.main .sec2 .left-div .contacts .contact-card footer .Emergency-div{
+    color: oklch(0.707 0.022 261.325);
+}
+.main .sec2 .left-div .contacts .contact-card footer .Favorites-div:hover{
+    background-color: #f3f4f6;
+    color: #ffb900;
+}
+.main .sec2 .left-div .contacts .contact-card footer .Emergency-div:hover{
+    background-color: #f3f4f6;
+    color: #ff2158;
+}
+.main .sec2 .left-div .contacts .contact-card footer .edit-div ,
+.main .sec2 .left-div .contacts .contact-card footer .delete-div{
+    color: oklch(0.551 0.027 264.364);
+}
+.main .sec2 .left-div .contacts .contact-card footer .edit-div:hover{
+    background-color: #eef2ff;
+    color: #4f39f6;
+}
+.main .sec2 .left-div .contacts .contact-card footer .delete-div:hover{
+    background-color: #fff1f2;
+    color: #ec003f;
+}
+.main .sec2 .right-div {
+    /* background-color: rgb(3, 33, 33); */
+    height: 500px;
+}
+
+.main .sec2 .right-div .Favorites,
+.main .sec2 .right-div .Emergency {
+    border-radius: 16px;
+    border: oklch(0.967 0.003 264.542) solid 0.666667px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.main .sec2 .right-div .uper-part {
+    height: 40.5px;
+    padding: 16px 20px;
+    background: linear-gradient(to right, oklch(0.987 0.022 95.277) 0%, oklch(0.98 0.016 73.684) 100%);
+    box-sizing: content-box;
+}
+
+.main .sec2 .right-div .Emergency .uper-part {
+    background: linear-gradient(to right, oklch(0.969 0.015 12.422) 0%, oklch(0.971 0.013 17.38) 100%);
+}
+
+.main .sec2 .right-div .uper-part .icon-div {
+    width: 36px;
+    height: 36px;
+    background: linear-gradient(to right bottom, oklch(0.828 0.189 84.429) 0%, oklch(0.705 0.213 47.604) 100%);
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.main .sec2 .right-div .Emergency .uper-part .icon-div {
+    background: linear-gradient(to right bottom, oklch(0.645 0.246 16.439) 0%, oklch(0.577 0.245 27.325) 100%);
+}
+
+.main .sec2 .right-div .uper-part h3 {
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.main .sec2 .right-div .uper-part p {
+    font-size: 11px;
+    line-height: 17px;
+    color: oklch(0.551 0.027 264.364);
+}
+
+.main .sec2 .right-div .last-part {
+    height: 100px;
+    padding: 12px;
+}
+
+p {
+    color: oklch(0.707 0.022 261.325);
+    font-size: 14px;
+    line-height: 20px;
+}
+
+/* model */
+.modal .modal-body {
+    scrollbar-width: none;
+}
+
+.modal .modal-body .per-photo {
+    width: 96px;
+    height: 96px;
+    background: linear-gradient(to right bottom, oklch(0.707 0.165 254.624) 0%, oklch(0.546 0.245 262.881) 100%);
+    font-size: 30px;
+}
+
+.modal .modal-body .img-div {
+    background-color: oklch(0.967 0.003 264.542);
+    box-sizing: content-box;
+    height: 20px;
+    padding: 8px 16px;
+    border-radius: 8px;
+}
+
+.modal .modal-body .img-div span {
+    font-size: 14px;
+    line-height: 20px;
+    color: oklch(0.373 0.034 259.733);
+}
+
+.modal .modal-body .img-div i {
+    color: #6a7282;
+    font-size: 14px;
+}
+
+.modal .modal-body form label span {
+    color: oklch(0.645 0.246 16.439);
+}
+
+.modal .modal-body form label {
+    font-size: 14px;
+    line-height: 20px;
+}
+
+.modal .modal-body form input,
+.modal .modal-body form select,
+.modal .modal-body form textarea {
+    padding: 12px 16px;
+    background-color: oklch(0.985 0.002 247.839);
+    border: oklch(0.928 0.006 264.531) solid 0.666667px;
+    border-radius: 12px;
+}
+
+.modal .modal-body form select {
+    appearance: none;
+}
+
+.modal .modal-body form textarea {
+    resize: none;
+}
+
+.modal .modal-body form .checkbox {
+    width: 20px;
+    height: 20px;
+}
+
+.modal .modal-body form .label span {
+    color: oklch(0.446 0.03 256.802);
+    font-size: 14px;
+    line-height: 20px;
+    transition: .3s;
+}
+
+.modal .modal-body form .label span:hover {
+    color: oklch(0.21 0.034 264.665);
+}
+
+.modal .modal-body form .label1 i {
+    color: oklch(0.828 0.189 84.429);
+}
+
+.modal .modal-body form .label2 i {
+    color: oklch(0.645 0.246 16.439);
+}
+
+.modal .modal-body .Cancel,
+.modal .modal-body .Save {
+    padding: 12px 20px;
+    background-color: oklch(0.967 0.003 264.542);
+    border-radius: 12px;
+    color: oklch(0.373 0.034 259.733);
+    font-size: 14px;
+    line-height: 20px;
+    transition: .3s;
+    width: 48.5%;
+}
+
+.modal .modal-body .Save {
+    background: linear-gradient(to right, oklch(0.541 0.281 293.009) 0%, oklch(0.511 0.262 276.966) 100%);
+}
+
+.modal .modal-body .Cancel:hover {
+    background-color: #e4e6ea;
+}
